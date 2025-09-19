@@ -1,0 +1,128 @@
+.Navbar {
+    padding: 15px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    .navbarmenu {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+        align-items: center;
+        color: #49557e;
+        font-size: 18px;
+    }
+
+    .Navbarright {
+        display: flex;
+        gap: 35px;
+        align-items: center;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+
+
+    .active {
+        border-bottom: 2px solid #49557e;
+        padding-bottom: 2px;
+
+    }
+
+    .basket_icon {
+        position: relative;
+    }
+
+    .additemicon {
+        position: relative;
+    }
+
+    .dot {
+        position: absolute;
+        background-color: tomato;
+        height: 10px;
+        width: 10px;
+        border-radius: 5px;
+        top: -14px;
+        right: 0px
+    }
+
+}
+
+.Navbar button {
+    font-size: 16px;
+    background: transparent;
+    color: #49557e;
+    padding: 10px 30px;
+    border: 1px solid tomato;
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 0.6em 1.2em;
+    font-size: clamp(12px, 2vw, 16px);
+
+}
+
+.Navbar button:hover {
+    background-color: #fff4f2;
+}
+
+
+@media (max-width:1050px) {
+    .logo {
+        width: 140px;
+    }
+
+    .navbarmenu {
+        gap: 20px;
+        font-size: 17px;
+
+    }
+
+    .Navbarright {
+        gap: 30px;
+
+        img {
+            width: 17px;
+        }
+
+        button {
+            padding: 7px 20px;
+        }
+    }
+}
+
+@media (max-width:900px) {
+    .logo {
+        width: 120px;
+    }
+
+    .navbarmenu {
+        gap: 15px;
+        font-size: 14px;
+
+    }
+
+    .Navbarright {
+        gap: 8px;
+
+        img {
+            width: 15px;
+        }
+
+        button {
+            padding: 6px;
+        }
+    }
+}
+
+@media (max-width:750px) {
+
+    .navbarmenu a {
+        display: none;
+    }
+
+
+}

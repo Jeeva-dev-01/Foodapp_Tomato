@@ -1,0 +1,88 @@
+.Footer {
+    color: white;
+    background-color: #323232;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 20px 9vw;
+    padding-top: 80px;
+    margin-top: 40px;
+
+    .Footer::-webkit-scrollbar {
+        display: none;
+    }
+
+    .footercontent {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+
+        gap: 80px;
+    }
+
+    .footercontetentleft {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: start;
+
+        img {
+            margin: 10px;
+        }
+    }
+
+    .footercenter {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        cursor: pointer;
+    }
+
+    .fooduilist {
+        list-style: none;
+
+        li {
+            padding: 3px;
+        }
+    }
+
+    .footerright {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        cursor: pointer;
+    }
+
+    .foodleftuilist {
+        list-style: none;
+    }
+
+    li {
+        padding: 3px;
+    }
+
+    hr {
+        margin-top: 10px;
+    }
+
+    .footercopyright {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 14px;
+    }
+
+    hr {
+        color: gray;
+    }
+
+
+
+}
+
+@media (max-width:750px) {
+    .footercontent {
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+    }
+}

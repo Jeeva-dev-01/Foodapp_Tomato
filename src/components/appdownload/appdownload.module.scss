@@ -1,0 +1,26 @@
+.appdownload {
+    margin: auto;
+    margin-top: 100px;
+    font-size: clamp(16px, 2vw, 30px);
+    text-align: center;
+    padding: 10px;
+    font-weight: 500;
+
+    .appdownloadpltform {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 30px;
+    }
+
+    img {
+        max-width: 140px;
+        transition: 0.1s;
+        cursor: pointer;
+
+        &:hover {
+            transform: scale(1.1);
+        }
+    }
+
+}

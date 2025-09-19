@@ -1,0 +1,62 @@
+.place_order {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+
+    margin-top: 100PX;
+    gap: 30px;
+}
+
+.cardtotal {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 0.5;
+}
+
+.cardtotaldetails {
+    display: flex;
+    justify-content: space-between;
+    color: #555;
+
+    hr {
+        margin: 10px;
+    }
+}
+
+.cardtotal button {
+    border: none;
+    border-radius: 10px;
+    background-color: tomato;
+    padding: 10px 0px;
+    width: max(12px, 200px);
+    color: white;
+
+}
+
+.place_order_left {
+    width: 100%;
+    max-width: max(30%, 500px);
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+
+}
+
+.multifields {
+    padding: 12px;
+
+
+    input {
+        margin-right: 10px;
+        height: 30px;
+        width: 180px;
+        padding: 12px;
+        border-color: 1px solid #c5c5c5;
+        border-radius: 4px;
+        outline-color: tomato;
+    }
+}

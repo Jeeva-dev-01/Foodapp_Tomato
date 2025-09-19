@@ -1,0 +1,126 @@
+.cart {
+    margin-top: 100px;
+    // margin-bottom: 108px;
+
+    hr {
+        height: 1px;
+        background-color: #e2e2e2;
+        border: none;
+    }
+
+    .cart_items_title {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr 1fr 1fr 1fr 0.5fr;
+        align-items: center;
+        color: gray;
+        font-size: max(1vw, 12px);
+
+    }
+
+    .cart_items_item {
+        display: grid;
+        grid-template-columns: 1fr 1.5fr 1fr 1fr 1fr 0.5fr;
+        align-items: center;
+        color: gray;
+        font-size: max(1vw, 12px);
+
+        margin: 10px 0px;
+
+        img {
+            width: 60px;
+        }
+
+
+
+        button {
+            height: 30px;
+            background-color: tomato;
+            border: none;
+            border-radius: 10px;
+            color: white;
+
+        }
+
+
+    }
+
+    .cardbottom {
+        margin-top: 50px;
+        display: flex;
+        justify-content: space-between;
+        gap: max(12vw, 20px);
+    }
+
+    .cardtotal {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        flex: 0.5;
+    }
+
+
+
+
+}
+
+.cardtotaldetails {
+    display: flex;
+    justify-content: space-between;
+    color: #555;
+
+    hr {
+        margin: 10px;
+    }
+}
+
+.cardtotal button {
+    border: none;
+    border-radius: 10px;
+    background-color: tomato;
+    padding: 10px 0px;
+    width: max(12px, 200px);
+    color: white;
+
+}
+
+.cartpromocodeinput {
+    color: #555;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    gap: 20px;
+    background-color: #eaeaea;
+
+
+    input {
+
+        background-color: transparent;
+        border: none;
+        outline: none;
+        padding-left: 10px;
+    }
+
+    button {
+        width: max(10vw, 150px);
+        padding: 12px 5px;
+        background-color: black;
+        color: white;
+        border: none;
+
+
+    }
+}
+
+.cardpromocode {
+    flex: 0.5;
+}
+
+@media (max-width:768px) {
+
+    .cardbottom {
+        display: flex;
+        flex-direction: column;
+        font-size: 14px;
+    }
+}

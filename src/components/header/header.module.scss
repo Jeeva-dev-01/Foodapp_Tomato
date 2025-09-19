@@ -1,0 +1,76 @@
+.header {
+    background: url(./../assests/header_img.png);
+    border-radius: 20px;
+    height: 34vw;
+    background-size: cover;
+    position: relative;
+    margin: 30px auto;
+
+}
+
+
+
+.headercontents {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    bottom: 3%;
+    gap: 1.5vw;
+    color: white;
+    margin: 50px 100px;
+    max-width: 50%;
+    animation: fadeIn 1s ease-in forwards;
+
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateX(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateX(0px)
+        }
+    }
+
+    .Heading {
+        font-weight: 500px;
+        font-size: clamp(13px, 4vw, 5vw);
+        line-height: 4.4vw;
+    }
+
+    .paracontent {
+        font-size: clamp(3px, 1.5vw, 15px);
+
+
+    }
+
+    button {
+        width: clamp(30px, 20vw, 120px);
+        height: 38px;
+        color: #747474;
+        border-radius: 20px;
+        border: none;
+        background-color: white;
+        font-size: 1vw;
+        cursor: pointer;
+        padding: 0.6em 1.2em;
+        font-size: clamp(10px, 2vw, 15px);
+
+
+    }
+}
+
+@media (max-width:750px) {
+
+    .headercontents {
+        padding-top: 40px;
+        gap: 30px
+    }
+
+    .paracontent {
+        display: none;
+    }
+}
